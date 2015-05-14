@@ -20,3 +20,63 @@ Sends the Html report as an email to a predefined recipients (optional).
 Creates log file for each run.
 Shows run time statistics in a progress bar (optional).
 Configurable framework, all the configurations must be exists in the configuration file.
+
+
+
+## Main Components:
+
+# 1- Config file:
+
+This file contains all the configurations that are needed in the framework run time, that includes the list of all environments and all the supported features in the framework.
+
+The relationship between the controller files (discuss later) and configuration file is many to many, you can run controller file against many environments and you can attach one environment to many flows, but you can attach just one environment for one flow.
+
+config.txt file:
+
+
+/**
+*
+* Configuration file that contains all parameters needed by the automation framework. 
+* 
+**/
+
+build=1.1
+suiteDir=./suite
+
+progress.bar.enable=true
+
+email.enable=false
+email.host=smtp.gmail.com
+email.from=harri.automation@gmail.com	
+email.password=yaser123
+email.to=yaser@harri.com
+email.attach.log=true
+
+// --------Local Environment----------
+environment=env1
+host.name=localhost
+host.platform=xp
+host.port=4444
+host.protocol=http
+
+browser.type=FireFox
+browser.version=8
+browser.url=http://www.harri.com/
+
+webDriver.timeouts.seconds=20
+webDriver.delete.allCookies=true
+
+
+// --------Sauce Environment----------
+environment=env2
+host.name=http://{user_name}:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
+host.platform=xp
+host.port=444
+host.protocol=https
+
+browser.type=firefox
+browser.version=7
+browser.url=http://www.harri.com/
+
+webDriver.timeouts.seconds=20
+webDriver.delete.allCookies=true
