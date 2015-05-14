@@ -67,7 +67,7 @@ config.txt file:
 * webDriver.delete.allCookies=true
 
 
-* // --------Sauce Environment----------
+ // --------Sauce Environment----------
 * environment=env2
 * host.name=http://{user_name}:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
 * host.platform=xp
@@ -145,32 +145,32 @@ positive	This attribute only exists in verify elemnts to indicate if this verifi
 The framework supposes to get independent flows, so one flow failure does not affect the execution of the other flows. The following is the test life cycle:
 
 
-`...Setup the test...`
-`Loading the config file`
-`Initialize an Html report`
-`Parsing the files`
-`Execute flow:`
-        `[Execute prerequisite flow if exists]:`
-    `Setup environment`
-        `Execute command:`
-        `Execute command:`
-        `Execute command:`
-    `Clean environment`
-`.`
-`.`
-`Flows`
-`.`
-`.`
-`Execute flow:`
-        `[Execute prerequisite flow if exists]:`
-    `Setup environment`
-        `Execute command:`
-        `Execute command:`
-        `Execute command:`
-    `Clean environment`
- 
-`Generate the HTML report`
-`...Tear down the test...`
+* `__`...Setup the test...`__`
+* `__`Loading the config file`__`
+* `__`Initialize an Html report`__`
+* `__`Parsing the files`__`
+* `__`Execute flow:`__`
+*         `__`[Execute prerequisite flow if exists]:`__`
+*     `__`Setup environment`__`
+*         `__`Execute command:`__`
+*         `__`Execute command:`__`
+*         `__`Execute command:`__`
+*     `__`Clean environment`__`
+* `__`.`__`
+* `__`.`__`
+* `__`Flows`__`
+* `__`.`__`
+* `__`.`__`
+* `__`Execute flow:`__`
+*         `__`[Execute prerequisite flow if exists]:`__`
+*     `__`Setup environment`__`
+*         `__`Execute command:`__`
+*         `__`Execute command:`__`
+*         `__`Execute command:`__`
+*     `__`Clean environment`__`
+*  
+* `__`Generate the HTML report`__`
+* `__`...Tear down the test...`__`
 
 The framework will quit the flow under execution from the first failure because no need to continue the execution, then it will start next flow execution.
 
