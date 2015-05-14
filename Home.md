@@ -80,3 +80,5 @@ config.txt file:
 
 * webDriver.timeouts.seconds=20
 * webDriver.delete.allCookies=true
+
+# 2- Controller.xml file:
