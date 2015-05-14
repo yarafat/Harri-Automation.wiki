@@ -133,11 +133,14 @@ selectradiobutton	Select radio button
 verifyelement	Verify element
 verifylink	Verify link
 Attributes
+
 Attribute	Description
+
 locatortype	Selenium locator type (xpath, id, linkText, partialLinkText, cssSelector, or tagName)
-locator	locator value
+locator	        locator value
 positive	This attribute only exists in verify elemnts to indicate if this verification type is positive or negative
-Test Life cycle:
+
+## Test Life cycle:
 
 The framework supposes to get independent flows, so one flow failure does not affect the execution of the other flows. The following is the test life cycle:
 
@@ -171,7 +174,7 @@ Generate the HTML report
 
 The framework will quit the flow under execution from the first failure because no need to continue the execution, then it will start next flow execution.
 
-Sauce Integration:
+## Sauce Integration:
 
 Sauce Labs is a cloud environment that contains many hosted browsers and platforms (http://saucelabs.com/), no need to install all browsers on your machine, just put your configurations in the config file to automate your suite against hosted browsers on Sauce Labs.
 
