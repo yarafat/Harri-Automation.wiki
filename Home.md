@@ -82,3 +82,22 @@ config.txt file:
 * webDriver.delete.allCookies=true
 
 # 2- Controller.xml file:
+
+<flow name='agent login' defect='23' testcaseid='44' env='env2'>
+
+    <clicklink locatortype='linkText'>Agent Login</clicklink>
+    <typetext  locatortype='id' locator='email'>agent1-test@quakebill.com</typetext>
+    <typetext locatortype='id' locator='passwd'>test123</typetext>
+    <clickbutton locatortype='xpath'>//input[@alt='Log In'ampbra;</clickbutton>
+    <verifytext positive='true'>FirstName LastName</verifytext>
+    <verifytext positive='true'>Log Out</verifytext>
+    <verifytext positive='false'>Log In</verifytext>
+</flow> 
+
+<flow name='agent logout' defect='23' testcaseid='44' preflow='agent login' env='env2'>
+
+    <clicklink locatortype='linkText'>Log Out</clicklink>
+    <verifytext positive='false'>FirstName LastName</verifytext>
+    <verifytext positive='false'>Log Out</verifytext>
+    <verifytext positive='true'>Log In</verifytext>
+</flow>
