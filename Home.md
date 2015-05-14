@@ -48,7 +48,7 @@ config.txt file:
 * email.enable=false
 * email.host=smtp.gmail.com
 * email.from=harri.automation@gmail.com	
-* email.password=yaser123
+* email.password={password}
 * email.to=yaser@harri.com
 * email.attach.log=true
 
