@@ -184,11 +184,10 @@ Set platform name, browser type, and browser version in the config file.
 Run your test.
 Emails About:
 
-Mohammed Kmail wrote:
 
 "Conclusion:
 
-We have a GUI automation framework that gives us a certain level of assurance or confidence for the Climate portal, it simulates user behavior to do regression testing and to evaluate the stability of the system. We have a framework that maps a semantic actions (black box tests) onto a programmatic actions to detect GUI errors, and to verify the functionality.
+We have a GUI automation framework that gives us a certain level of assurance or confidence for the harri portal, it simulates user behavior to do regression testing and to evaluate the stability of the system. We have a framework that maps a semantic actions (black box tests) onto a programmatic actions to detect GUI errors, and to verify the functionality.
 
 The tester can capture/playback the executed tests since the framework is integrated with "Saucelabs".
 
