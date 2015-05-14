@@ -182,13 +182,12 @@ Run Your Test On Sauce:
 
 Signup in https://saucelabs.com/
 Login with your user name and password.
-Get your API Key and user name then add them to config .txt file: host.name=http://moh_kmail:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
+Get your API Key and user name then add them to config .txt file: host.name=http://[user_name]:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
 Set platform name, browser type, and browser version in the config file.
 Run your test.
-Emails About:
 
 
-"Conclusion:
+## "Conclusion:
 
 We have a GUI automation framework that gives us a certain level of assurance or confidence for the harri portal, it simulates user behavior to do regression testing and to evaluate the stability of the system. We have a framework that maps a semantic actions (black box tests) onto a programmatic actions to detect GUI errors, and to verify the functionality.
 
