@@ -40,43 +40,43 @@ config.txt file:
 * 
 **/
 
-build=1.1
-suiteDir=./suite
+* build=1.1
+* suiteDir=./suite
 
-progress.bar.enable=true
+* progress.bar.enable=true
 
-email.enable=false
-email.host=smtp.gmail.com
-email.from=harri.automation@gmail.com	
-email.password=yaser123
-email.to=yaser@harri.com
-email.attach.log=true
+* email.enable=false
+* email.host=smtp.gmail.com
+* email.from=harri.automation@gmail.com	
+* email.password=yaser123
+* email.to=yaser@harri.com
+* email.attach.log=true
 
-// --------Local Environment----------
-environment=env1
-host.name=localhost
-host.platform=xp
-host.port=4444
-host.protocol=http
+* // --------Local Environment----------
+* environment=env1
+* host.name=localhost
+* host.platform=xp
+* host.port=4444
+* host.protocol=http
 
-browser.type=FireFox
-browser.version=8
-browser.url=http://www.harri.com/
+* browser.type=FireFox
+* browser.version=8
+* browser.url=http://www.harri.com/
 
-webDriver.timeouts.seconds=20
-webDriver.delete.allCookies=true
+* webDriver.timeouts.seconds=20
+* webDriver.delete.allCookies=true
 
 
-// --------Sauce Environment----------
-environment=env2
-host.name=http://{user_name}:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
-host.platform=xp
-host.port=444
-host.protocol=https
+* // --------Sauce Environment----------
+* environment=env2
+* host.name=http://{user_name}:7a49ba2b-46ac-475e-b3a7-6af2751ac11c@ondemand.saucelabs.com:80/wd/hub
+* host.platform=xp
+* host.port=444
+* host.protocol=https
 
-browser.type=firefox
-browser.version=7
-browser.url=http://www.harri.com/
+* browser.type=firefox
+* browser.version=7
+* browser.url=http://www.harri.com/
 
-webDriver.timeouts.seconds=20
-webDriver.delete.allCookies=true
+* webDriver.timeouts.seconds=20
+* webDriver.delete.allCookies=true
