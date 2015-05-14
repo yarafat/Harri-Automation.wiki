@@ -25,7 +25,7 @@ Configurable framework, all the configurations must be exists in the configurati
 
 ## Main Components:
 
-# 1- Config file:
+### 1- Config file:
 
 This file contains all the configurations that are needed in the framework run time, that includes the list of all environments and all the supported features in the framework.
 
@@ -81,7 +81,7 @@ config.txt file:
 * webDriver.timeouts.seconds=20
 * webDriver.delete.allCookies=true
 
-# 2- Controller.xml file:
+### 2- Controller.xml file:
 
 <flow name='agent login' defect='23' testcaseid='44' env='env2'>
 
@@ -103,18 +103,18 @@ config.txt file:
 </flow>
 
 
-Flow:
+### 3- Flow:
 
-Each flow contains many commands and attributes.
+1. Each flow contains many commands and attributes.
 
-Commands: XML elements translated to Selenium commands.
+> Commands: XML elements translated to Selenium commands.
 Attributes:
 Attribute	Description
 name	The name of the flow (it must be unique)
 defect	The bug id that corresponds to this failure flow
 testcaseid	The test case id that corresponds to this flow
 env	The environment in the config.txt file that will be the host for this flow
-preflow	Flow name that is a prerequisite for this flow (must be exist in the controller files)
+preflow  	Flow name that is a prerequisite for this flow (must be exist in the controller files)
 Command:
 
 Each command corresponds to Selenium command.
